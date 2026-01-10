@@ -1,12 +1,12 @@
-## FPS SHOOTER ##
+# FPS SHOOTER
 
 Server-Authoritative Multiplayer FPS built in Godot 4
 
 FPS SHOOTER is a multiplayer first-person shooter built around a server-authoritative networking model. The game is focused on synchronized, validated gameplay where all important actions are processed by the server.
 
-### Game Features:
+## Game Features:
 
-# Multiplayer Systems
+### Multiplayer Systems
 
 -Server-authoritative player movement
 -Server-authoritative shooting and damage
@@ -15,31 +15,31 @@ FPS SHOOTER is a multiplayer first-person shooter built around a server-authorit
 -Player pings
 -Weapon dropping
 
-# Player Systems
+### Player Systems
 
 -Custom player names on join
 -Team selection
 -Live player statistics when holding TAB
 
-# Weapons
+### Weapons
 
 -Pistol
 -Sniper rifle with scope
 
-# Maps
+### Maps
 
 - 2 playable maps
 
-# Engine and Technology
+### Engine and Technology
 
 -Engine: Godot Engine 4.4.1
 -Networking model: Server-authoritative multiplayer
 -Clients send inputs, server validates movement, weapons, and damage
 
-# Assets
+### Assets
 
 -Uses open-source texture packs and assets
 
-# Development Status
+#### Development Status
 
 -The game is actively being developed and will continue to receive new features, maps, and improvements
